@@ -92,4 +92,4 @@ Contributions are welcome! Feel free to open issues or pull requests. For featur
 - [Topic on Ziggit](https://ziex.dev/r/ziggit)
 - [Project on Zig Discord Community](https://ziex.dev/r/zig-discord) (Join Zig Discord first: https://discord.gg/zig)
 - [GitHub](https://github.com/nurulhudaapon/ziex)
-- [Zig Language](https://ziglang.org/)
+- [Zig Language](https://ziglang.org/)# ziex-playground
