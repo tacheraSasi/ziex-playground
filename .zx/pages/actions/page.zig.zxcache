@@ -1,0 +1,1 @@
+[{"type":"client","id":"cec9808","name":"LoginForm","path":"pages/actions/page.zig","import":"@zx.Client.ComponentMeta.init(@@@import(@@pages/actions/page.zig@@).LoginForm)@","route":"/actions"}]

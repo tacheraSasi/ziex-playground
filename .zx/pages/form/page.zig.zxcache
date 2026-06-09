@@ -1,0 +1,1 @@
+[{"type":"client","id":"ce02df4","name":"AuthForm","path":"pages/form/page.zig","import":"@zx.Client.ComponentMeta.init(@@@import(@@pages/form/page.zig@@).AuthForm)@","route":"/form"}]

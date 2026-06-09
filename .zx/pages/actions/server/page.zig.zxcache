@@ -1,0 +1,1 @@
+[{"type":"client","id":"c12a439","name":"EventForm","path":"pages/actions/server/page.zig","import":"@zx.Client.ComponentMeta.init(@@@import(@@pages/actions/server/page.zig@@).EventForm)@","route":"/actions/server"}]
